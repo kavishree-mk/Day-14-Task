@@ -27,13 +27,13 @@ NexaTech is a responsive company landing page built using HTML, CSS, Bootstrap 5
 ## Screenshots
 
 ### Mobile View
-![Mobile Screenshot](screenshots/mobile.png)
+![Mobile Screenshot](screenshots/Mobile.png)
 
 ### Tablet View
-![Tablet Screenshot](screenshots/tablet.png)
+![Tablet Screenshot](screenshots/Tablet.png)
 
 ### Desktop View
-![Desktop Screenshot](screenshots/desktop.png)
+![Desktop Screenshot](screenshots/Desktop.png)
 
 ## How to Run
 1. Download or clone this repository.
